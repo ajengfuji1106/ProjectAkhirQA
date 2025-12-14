@@ -1,0 +1,10 @@
+{
+  "employee": {
+    "Nama": "James",
+    "Namalengkap": "James Butler",
+    "invalidName": "Ajeng",
+    "karakterspesial": "@#$%&*"
+  },
+  "jobTitle": "Account Assistant",
+  "location": "New York Sales Office"
+}
